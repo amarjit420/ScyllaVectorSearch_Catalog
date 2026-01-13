@@ -19,3 +19,6 @@ certs/
 *.egg-info/
 dist/
 build/
+
+# Local developer helpers (keep local, don't commit)
+dev/
