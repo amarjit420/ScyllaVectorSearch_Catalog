@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Local data / downloads
+data/
+certs/
+*.pem
+
+# macOS
+.DS_Store
+
+
+# Packaging / build artefacts
+*.egg-info/
+dist/
+build/
