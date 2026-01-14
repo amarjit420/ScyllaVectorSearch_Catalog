@@ -22,3 +22,4 @@ build/
 
 # Local developer helpers (keep local, don't commit)
 dev/
+scripts/build_manifest_from_jpgs.py
